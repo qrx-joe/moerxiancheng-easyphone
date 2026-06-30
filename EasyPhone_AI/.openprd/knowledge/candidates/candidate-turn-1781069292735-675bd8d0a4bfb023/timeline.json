@@ -1,0 +1,32 @@
+[
+  {
+    "event": "run-verify",
+    "message": "run verify failed: standards, validate",
+    "status": "needs-attention",
+    "at": "2026-06-10 13:49:11"
+  },
+  {
+    "event": "quality-verify",
+    "message": "quality production-ready",
+    "status": "pass",
+    "at": "2026-06-10 13:49:10"
+  },
+  {
+    "event": "quality-verify",
+    "message": "quality production-ready",
+    "status": "pass",
+    "at": "2026-06-08 19:02:46"
+  },
+  {
+    "event": "dev-check",
+    "message": "dev-check attention=0, warning=0",
+    "status": "pass",
+    "at": "2026-06-08 19:01:45"
+  },
+  {
+    "event": "quality-verify",
+    "message": "quality needs-attention",
+    "status": "needs-attention",
+    "at": "2026-06-08 18:02:56"
+  }
+]

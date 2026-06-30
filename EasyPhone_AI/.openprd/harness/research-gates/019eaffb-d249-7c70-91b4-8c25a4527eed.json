@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "active": false,
+  "kind": "deepwiki",
+  "status": "evidence-collected",
+  "openedAt": "2026-06-10 13:28:12",
+  "updatedAt": "2026-06-10 13:34:44",
+  "promptPreview": "PLEASE IMPLEMENT THIS PLAN: # EasyPhone AI 参赛 README 与提交计划 ## Summary 按“GitHub 公开仓库 + 根目录 README.md + Vercel Demo/录屏 + 飞书表单”的路径提交。README 面向评委，不再写成开发者手册，而是突出：老人手机教练、低风险一步一步教、高风险立刻停下并生成家人求助卡。 一个要清醒的风险：当前项目文档显示 **M5 AI API 接入待办**。README 里不能硬吹“已接入大模型”。要么提交前完成 M5，要么诚实写成“规则兜底 + Web Speech + AI Agent 设计，LLM 接入为下一阶段”。别在第 13 项里把待办写成已完成，评委一试就露馅。 ## Key Changes - 重写根目录 `README.md`，按比赛要求组织为： - 项目名称 + 一句话简介 - 单人项目介绍：姓名/角色/背景待填 - 问题陈述：低识字老人不会表达、不会搜索、遇到验证码/转账/屏幕共享易被骗 - 解决方案：语音提问、风险分流、低风险分步指导、高风险中断、家人求助卡 - 技术或创",
+  "localEvidenceSeen": false,
+  "externalEvidence": {
+    "readWikiStructure": true,
+    "askQuestion": true,
+    "resolveLibraryId": false,
+    "queryDocs": false
+  },
+  "sessionId": "019eaffb-d249-7c70-91b4-8c25a4527eed",
+  "closedAt": "2026-06-10 13:35:06",
+  "satisfiedAt": "2026-06-10 13:35:06"
+}

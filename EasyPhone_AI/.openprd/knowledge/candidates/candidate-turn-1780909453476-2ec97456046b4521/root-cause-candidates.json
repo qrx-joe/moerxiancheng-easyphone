@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Inspect scripts/verify-optional-deps.mjs"
+  },
+  {
+    "title": "Inspect vercel.json"
+  },
+  {
+    "title": "Inspect package.json"
+  },
+  {
+    "title": "Inspect pnpm-workspace.yaml"
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "event": "dev-check",
+    "message": "dev-check attention=0, warning=0",
+    "status": "pass",
+    "at": "2026-06-08 19:01:45"
+  },
+  {
+    "event": "quality-verify",
+    "message": "quality needs-attention",
+    "status": "needs-attention",
+    "at": "2026-06-08 18:02:56"
+  }
+]

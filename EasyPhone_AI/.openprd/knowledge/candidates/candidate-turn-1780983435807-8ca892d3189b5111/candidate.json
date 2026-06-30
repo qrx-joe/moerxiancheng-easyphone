@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "candidateId": "candidate-turn-1780983435807-8ca892d3189b5111",
+  "status": "pending-review",
+  "createdAt": "2026-06-09 14:24:08",
+  "updatedAt": "2026-06-09 16:44:50",
+  "sourceKind": "diagnostic-report",
+  "sourceRef": "candidate-turn-1780983435807-8ca892d3189b5111",
+  "title": "要彻底关掉这两个失败用例，我需要你定方向（每一个都改安全不变量）： Fix #3 —— URL reason 不渲染到响应体的 RSC payload： - A. 删 audit log，page.tsx 不再解构 reason（RSC payload 就不含它）。最干净，但丢了诊断价值。 - B. 改用 headers().get('x-url') / 自己 parse，searchParams 类型里不放 reason。最严谨，但要碰 request 边界。 Fix #8",
+  "summary": "本轮修改了 2 个可沉淀文件。 本轮结果里已经出现可复用的症状、排查线索或根因模式，不应该只留在当前对话里。 已记录 3 条回顾信号。",
+  "categories": [
+    "hidden-debug-knowledge",
+    "high-impact-fix"
+  ],
+  "reasons": [
+    "本轮结果里已经出现可复用的症状、排查线索或根因模式，不应该只留在当前对话里。",
+    "这次修复已经带有验证或收尾证据，适合尽快抽象成项目级研发经验。"
+  ],
+  "touchedFiles": [
+    "src/app/risk-alert/page.tsx",
+    "scripts/smoke.mjs"
+  ],
+  "reviewSignals": [
+    {
+      "id": "quality-verify",
+      "kind": "quality-verify",
+      "at": "2026-06-09 16:44:50",
+      "ok": true,
+      "productionReady": true,
+      "attentionGates": [],
+      "summary": "quality production-ready",
+      "touchedFiles": []
+    },
+    {
+      "id": "run-verify",
+      "kind": "run-verify",
+      "at": "2026-06-09 16:44:48",
+      "ok": true,
+      "productionReady": true,
+      "attentionGates": [],
+      "summary": "run verify passed",
+      "touchedFiles": []
+    },
+    {
+      "id": "dev-check",
+      "kind": "dev-check",
+      "at": "2026-06-09 16:20:02",
+      "ok": true,
+      "productionReady": null,
+      "attentionGates": [],
+      "summary": "dev-check attention=0, warning=0",
+      "touchedFiles": [
+        "src/app/risk-alert/page.tsx",
+        "scripts/smoke.mjs"
+      ]
+    }
+  ],
+  "files": {
+    "candidate": "D:\\code\\EasyPhone_AI\\.openprd\\knowledge\\candidates\\candidate-turn-1780983435807-8ca892d3189b5111\\candidate.json",
+    "candidateDir": "D:\\code\\EasyPhone_AI\\.openprd\\knowledge\\candidates\\candidate-turn-1780983435807-8ca892d3189b5111",
+    "draftSkill": "D:\\code\\EasyPhone_AI\\.openprd\\knowledge\\drafts\\openprd-experience-diagnostic-candidate-turn-1780983435807-8ca892d3189b5111\\SKILL.md"
+  },
+  "suggestedLearnCommand": "openprd quality . --learn --from .openprd\\knowledge\\candidates\\candidate-turn-1780983435807-8ca892d3189b5111"
+}

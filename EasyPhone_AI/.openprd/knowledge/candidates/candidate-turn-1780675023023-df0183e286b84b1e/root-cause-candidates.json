@@ -1,0 +1,38 @@
+[
+  {
+    "title": "Inspect src/app/confirm/confirm-actions.tsx"
+  },
+  {
+    "title": "Inspect src/app/confirm/page.tsx"
+  },
+  {
+    "title": "Inspect src/app/layout.tsx"
+  },
+  {
+    "title": "Inspect src/app/page.tsx"
+  },
+  {
+    "title": "Inspect src/app/risk-alert/risk-alert-client.tsx"
+  },
+  {
+    "title": "Inspect src/app/tutorial/page.tsx"
+  },
+  {
+    "title": "Inspect src/app/tutorial/tutorial-client.tsx"
+  },
+  {
+    "title": "Inspect src/lib/ai/route-with-fallback.test.ts"
+  },
+  {
+    "title": "Inspect src/lib/speech/speak-button.tsx"
+  },
+  {
+    "title": "Inspect src/lib/speech/speech-rate.tsx"
+  },
+  {
+    "title": "Inspect src/lib/speech/use-speech-recognition.ts"
+  },
+  {
+    "title": "Inspect src/lib/speech/voice-input-button.tsx"
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "name": "easyphone-mcp-server",
+  "version": "0.1.0",
+  "private": true,
+  "description": "EasyPhone AI 领域能力 MCP-Server (HICOOL 2026 · 阶段1)",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "start": "node --import tsx src/server.ts",
+    "dev": "node --import tsx src/server.ts",
+    "test": "node --test \"src/**/*.test.ts\""
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.29.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "tsx": "^4.19.0",
+    "typescript": "^5"
+  }
+}

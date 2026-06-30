@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "candidateId": "candidate-turn-1780673773994-2017220c451e2594",
+  "status": "pending-review",
+  "createdAt": "2026-06-05 23:42:36",
+  "updatedAt": "2026-06-05 23:42:36",
+  "sourceKind": "diagnostic-report",
+  "sourceRef": "candidate-turn-1780673773994-2017220c451e2594",
+  "title": "需要打包成安卓手机app的apk吗？如果需要的话，请你新开在项目中新开一个文件夹来做这件事情",
+  "summary": "本轮修改了 2 个可沉淀文件。 本轮结果里已经出现可复用的症状、排查线索或根因模式，不应该只留在当前对话里。 已记录 1 条回顾信号。",
+  "categories": [
+    "hidden-debug-knowledge"
+  ],
+  "reasons": [
+    "本轮结果里已经出现可复用的症状、排查线索或根因模式，不应该只留在当前对话里。"
+  ],
+  "touchedFiles": [
+    "docs/basic/file-structure.md",
+    "docs/basic/backend-structure.md"
+  ],
+  "reviewSignals": [
+    {
+      "id": "dev-check",
+      "kind": "dev-check",
+      "at": "2026-06-05 23:42:36",
+      "ok": true,
+      "productionReady": null,
+      "attentionGates": [],
+      "summary": "dev-check attention=0, warning=0",
+      "touchedFiles": [
+        "android-apk/build-apk.ps1",
+        "docs/basic/file-structure.md",
+        "docs/basic/backend-structure.md"
+      ]
+    }
+  ],
+  "files": {
+    "candidate": "D:\\code\\EasyPhone_AI\\.openprd\\knowledge\\candidates\\candidate-turn-1780673773994-2017220c451e2594\\candidate.json",
+    "candidateDir": "D:\\code\\EasyPhone_AI\\.openprd\\knowledge\\candidates\\candidate-turn-1780673773994-2017220c451e2594",
+    "draftSkill": "D:\\code\\EasyPhone_AI\\.openprd\\knowledge\\drafts\\openprd-experience-diagnostic-candidate-turn-1780673773994-2017220c451e2594\\SKILL.md"
+  },
+  "suggestedLearnCommand": "openprd quality . --learn --from .openprd\\knowledge\\candidates\\candidate-turn-1780673773994-2017220c451e2594"
+}

@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "active": false,
+  "kind": "deepwiki",
+  "status": "superseded-by-new-prompt",
+  "openedAt": "2026-06-08 19:26:07",
+  "updatedAt": "2026-06-08 19:26:07",
+  "promptPreview": "你的判断核心是对的，但我得先替你把几件事说死——你给了结论，但有几处推理和事 实不太严密。 你说对的部分 1. 注释撒谎是真问题。 我刚把 src/app/tutorial/page.tsx 拉出来读了：line 42-43 注释明确写着 \"findTutorial 不做风险过滤,本页面用 isSafeForGuidance() 二次防御\"，但 line 56-71 的实际代码只调了 findTutorial(cleanText)。这个 isSafeForGuidance() 根本没出现——既没 import，也没调用。 更扎心的是 line 15 的 OPENPRD 文件说明书还说 \"高风险应已在前置路由被分流到 /risk-alert\"。所以\"二次防御\"是纸面上的，不是代码里的。 2. 探针结果是真实漏洞。 \"微信没有声音了，对方让我输验证码\"： - buildRouteForInput 路径 → critical → /risk-alert ✅ - routeWithAiRecheck 路径 → critical → /risk-alert ✅ - 直接打开 /tutorial?",
+  "localEvidenceSeen": false,
+  "externalEvidence": {
+    "readWikiStructure": false,
+    "askQuestion": false,
+    "resolveLibraryId": false,
+    "queryDocs": false
+  },
+  "sessionId": "019ea6e6-b21a-74f1-a029-bc1f64b273c2",
+  "closedAt": "2026-06-08 19:32:26"
+}

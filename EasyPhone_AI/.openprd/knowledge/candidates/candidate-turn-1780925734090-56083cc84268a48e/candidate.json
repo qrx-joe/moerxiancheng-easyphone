@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "candidateId": "candidate-turn-1780925734090-56083cc84268a48e",
+  "status": "pending-review",
+  "createdAt": "2026-06-08 22:00:47",
+  "updatedAt": "2026-06-09 12:57:14",
+  "sourceKind": "diagnostic-report",
+  "sourceRef": "candidate-turn-1780925734090-56083cc84268a48e",
+  "title": "# Files mentioned by the user: ## 已粘贴的文本.txt: C:\\Users\\14536\\.codex/attachments/21faae41-ea06-4c9f-b135-42507947f0ab/pasted-text.txt ## My request for Codex: 现在还有问题吗",
+  "summary": "本轮修改了 7 个可沉淀文件。 本轮结果里已经出现可复用的症状、排查线索或根因模式，不应该只留在当前对话里。 已记录 3 条回顾信号。",
+  "categories": [
+    "hidden-debug-knowledge",
+    "high-impact-fix"
+  ],
+  "reasons": [
+    "本轮结果里已经出现可复用的症状、排查线索或根因模式，不应该只留在当前对话里。",
+    "这次修复已经带有验证或收尾证据，适合尽快抽象成项目级研发经验。"
+  ],
+  "touchedFiles": [
+    "src/domain/routing/deep-link-guard.ts",
+    "src/domain/routing/deep-link-guard.test.ts",
+    "src/domain/routing/deep-link-guard.wiring.test.ts",
+    "src/app/confirm/page.tsx",
+    "src/app/tutorial/page.tsx",
+    "scripts/smoke.mjs",
+    "docs/08-sprint-0-decisions.md"
+  ],
+  "reviewSignals": [
+    {
+      "id": "run-verify",
+      "kind": "run-verify",
+      "at": "2026-06-09 12:57:14",
+      "ok": true,
+      "productionReady": true,
+      "attentionGates": [],
+      "summary": "run verify passed",
+      "touchedFiles": []
+    },
+    {
+      "id": "quality-verify",
+      "kind": "quality-verify",
+      "at": "2026-06-09 12:57:14",
+      "ok": true,
+      "productionReady": true,
+      "attentionGates": [],
+      "summary": "quality production-ready",
+      "touchedFiles": []
+    },
+    {
+      "id": "dev-check",
+      "kind": "dev-check",
+      "at": "2026-06-08 22:00:47",
+      "ok": true,
+      "productionReady": null,
+      "attentionGates": [],
+      "summary": "dev-check attention=0, warning=0",
+      "touchedFiles": [
+        "src/domain/routing/deep-link-guard.ts",
+        "src/domain/routing/deep-link-guard.test.ts",
+        "src/domain/routing/deep-link-guard.wiring.test.ts",
+        "src/app/confirm/page.tsx",
+        "src/app/tutorial/page.tsx",
+        "src/domain/routing/EasyPhone_AI_routing_README.md",
+        "scripts/smoke.mjs",
+        "scripts/EasyPhone_AI_scripts_README.md",
+        "README.md",
+        "docs/08-sprint-0-decisions.md"
+      ]
+    }
+  ],
+  "files": {
+    "candidate": "D:\\code\\EasyPhone_AI\\.openprd\\knowledge\\candidates\\candidate-turn-1780925734090-56083cc84268a48e\\candidate.json",
+    "candidateDir": "D:\\code\\EasyPhone_AI\\.openprd\\knowledge\\candidates\\candidate-turn-1780925734090-56083cc84268a48e",
+    "draftSkill": "D:\\code\\EasyPhone_AI\\.openprd\\knowledge\\drafts\\openprd-experience-diagnostic-candidate-turn-1780925734090-56083cc84268a48e\\SKILL.md"
+  },
+  "suggestedLearnCommand": "openprd quality . --learn --from .openprd\\knowledge\\candidates\\candidate-turn-1780925734090-56083cc84268a48e"
+}

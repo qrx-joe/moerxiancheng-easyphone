@@ -1,0 +1,151 @@
+{
+  "id": "candidate-turn-1780675023023-df0183e286b84b1e",
+  "knowledgeCandidateId": "candidate-turn-1780675023023-df0183e286b84b1e",
+  "title": "本轮项目回顾",
+  "status": "pass",
+  "summary": {
+    "title": "本轮项目回顾",
+    "status": "pass",
+    "message": "本轮修改了 12 个可沉淀文件。 本轮结果里已经出现可复用的症状、排查线索或根因模式，不应该只留在当前对话里。 已记录 3 条回顾信号。"
+  },
+  "problem": "本轮修改了 12 个可沉淀文件。 本轮结果里已经出现可复用的症状、排查线索或根因模式，不应该只留在当前对话里。 已记录 3 条回顾信号。",
+  "message": "本轮修改了 12 个可沉淀文件。 本轮结果里已经出现可复用的症状、排查线索或根因模式，不应该只留在当前对话里。 已记录 3 条回顾信号。",
+  "touchedFiles": [
+    "src/app/confirm/confirm-actions.tsx",
+    "src/app/confirm/page.tsx",
+    "src/app/layout.tsx",
+    "src/app/page.tsx",
+    "src/app/risk-alert/risk-alert-client.tsx",
+    "src/app/tutorial/page.tsx",
+    "src/app/tutorial/tutorial-client.tsx",
+    "src/lib/ai/route-with-fallback.test.ts",
+    "src/lib/speech/speak-button.tsx",
+    "src/lib/speech/speech-rate.tsx",
+    "src/lib/speech/use-speech-recognition.ts",
+    "src/lib/speech/voice-input-button.tsx"
+  ],
+  "reviewSignals": [
+    {
+      "id": "run-verify",
+      "kind": "run-verify",
+      "at": "2026-06-07 16:57:30",
+      "ok": true,
+      "productionReady": true,
+      "attentionGates": [],
+      "summary": "run verify passed",
+      "touchedFiles": []
+    },
+    {
+      "id": "quality-verify",
+      "kind": "quality-verify",
+      "at": "2026-06-07 16:57:30",
+      "ok": true,
+      "productionReady": true,
+      "attentionGates": [],
+      "summary": "quality production-ready",
+      "touchedFiles": []
+    },
+    {
+      "id": "dev-check",
+      "kind": "dev-check",
+      "at": "2026-06-07 16:56:43",
+      "ok": true,
+      "productionReady": null,
+      "attentionGates": [],
+      "summary": "dev-check attention=0, warning=0",
+      "touchedFiles": [
+        "src/app/confirm/confirm-actions.tsx",
+        "src/app/confirm/page.tsx",
+        "src/app/layout.tsx",
+        "src/app/page.tsx",
+        "src/app/risk-alert/risk-alert-client.tsx",
+        "src/app/tutorial/page.tsx",
+        "src/app/tutorial/tutorial-client.tsx",
+        "src/lib/ai/route-with-fallback.test.ts",
+        "src/lib/speech/speak-button.tsx",
+        "src/lib/speech/speech-rate.tsx",
+        "src/lib/speech/use-speech-recognition.ts",
+        "src/lib/speech/voice-input-button.tsx"
+      ]
+    }
+  ],
+  "runtimeEvents": [
+    {
+      "eventName": "run-verify",
+      "status": "pass",
+      "message": "run verify passed",
+      "touchedFiles": [],
+      "at": "2026-06-07 16:57:30"
+    },
+    {
+      "eventName": "quality-verify",
+      "status": "pass",
+      "message": "quality production-ready",
+      "touchedFiles": [],
+      "at": "2026-06-07 16:57:30"
+    },
+    {
+      "eventName": "dev-check",
+      "status": "pass",
+      "message": "dev-check attention=0, warning=0",
+      "touchedFiles": [
+        "src/app/confirm/confirm-actions.tsx",
+        "src/app/confirm/page.tsx",
+        "src/app/layout.tsx",
+        "src/app/page.tsx",
+        "src/app/risk-alert/risk-alert-client.tsx",
+        "src/app/tutorial/page.tsx",
+        "src/app/tutorial/tutorial-client.tsx",
+        "src/lib/ai/route-with-fallback.test.ts",
+        "src/lib/speech/speak-button.tsx",
+        "src/lib/speech/speech-rate.tsx",
+        "src/lib/speech/use-speech-recognition.ts",
+        "src/lib/speech/voice-input-button.tsx"
+      ],
+      "at": "2026-06-07 16:56:43"
+    }
+  ],
+  "timeline": [
+    {
+      "event": "run-verify",
+      "message": "run verify passed",
+      "status": "pass",
+      "line": null,
+      "at": "2026-06-07 16:57:30"
+    },
+    {
+      "event": "quality-verify",
+      "message": "quality production-ready",
+      "status": "pass",
+      "line": null,
+      "at": "2026-06-07 16:57:30"
+    },
+    {
+      "event": "dev-check",
+      "message": "dev-check attention=0, warning=0",
+      "status": "pass",
+      "line": null,
+      "at": "2026-06-07 16:56:43"
+    }
+  ],
+  "rootCauseCandidates": [
+    {
+      "title": "本轮项目回顾"
+    }
+  ],
+  "verificationSteps": [
+    "run verify passed",
+    "quality production-ready",
+    "dev-check attention=0, warning=0",
+    "复现一次同类路径，确认新的诊断包仍能导出 runtime-events、timeline、root-cause-candidates 和 diagnostic-report。",
+    "重点核对 run-verify -> quality-verify -> dev-check 的顺序是否符合预期。",
+    "修复后再次执行同一路径，确认时间线不再在历史失败断点中断。",
+    "把最终诊断包与质量报告一起归档，确保后续 Agent 能直接复用已有排查路径。"
+  ],
+  "prevention": [
+    "把本轮修复抽象成项目级 skill，而不是只保留一次性聊天上下文。",
+    "关键路径默认保留 runtime-events、timeline、root-cause-candidates、diagnostic-report 四类证据，而不是等故障出现后再补日志。",
+    "失败事件和补偿事件使用稳定事件名，避免把根因埋在自由文本里。",
+    "修复完成后保留一份成功与失败对照诊断包，并运行 openprd quality . --learn --from <diagnostics-dir> 更新项目经验。"
+  ]
+}

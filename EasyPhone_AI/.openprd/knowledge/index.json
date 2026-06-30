@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "updatedAt": "2026-06-10 18:08:20",
+  "incidents": [],
+  "patterns": [],
+  "skills": [],
+  "candidates": [
+    {
+      "candidateId": "candidate-turn-1781085735549-552691f6fac4e981",
+      "status": "pending-review",
+      "path": "D:\\code\\EasyPhone_AI\\.openprd\\knowledge\\candidates\\candidate-turn-1781085735549-552691f6fac4e981\\candidate.json",
+      "sourceKind": "diagnostic-report",
+      "sourceRef": "candidate-turn-1781085735549-552691f6fac4e981",
+      "title": "我手动删除了readme中无用的内容，你可以再检查一下序号等问题",
+      "draftSkillPath": "D:\\code\\EasyPhone_AI\\.openprd\\knowledge\\drafts\\openprd-experience-diagnostic-candidate-turn-1781085735549-552691f6fac4e981\\SKILL.md"
+    },
+    {
+      "candidateId": "candidate-turn-1781069292735-675bd8d0a4bfb023",
+      "status": "pending-review",
+      "path": "D:\\code\\EasyPhone_AI\\.openprd\\knowledge\\candidates\\candidate-turn-1781069292735-675bd8d0a4bfb023\\candidate.json",
+      "sourceKind": "diagnostic-report",
+      "sourceRef": "candidate-turn-1781069292735-675bd8d0a4bfb023",
+      "title": "PLEASE IMPLEMENT THIS PLAN: # EasyPhone AI 参赛 README 与提交计划 ## Summary 按“GitHub 公开仓库 + 根目录 README.md + Vercel Demo/录屏 + 飞书表单”的路径提交。README 面向评委，不再写成开发者手册，而是突出：老人手机教练、低风险一步一步教、高风险立刻停下并生成家人求助卡。 一个要清醒的风险：当前项目文档显示 **M5 AI API 接入待办**。README 里不能硬吹“",
+      "draftSkillPath": "D:\\code\\EasyPhone_AI\\.openprd\\knowledge\\drafts\\openprd-experience-diagnostic-candidate-turn-1781069292735-675bd8d0a4bfb023\\SKILL.md"
+    },
+    {
+      "candidateId": "candidate-turn-1780675023023-df0183e286b84b1e",
+      "status": "pending-review",
+      "path": "D:\\code\\EasyPhone_AI\\.openprd\\knowledge\\candidates\\candidate-turn-1780675023023-df0183e286b84b1e\\candidate.json",
+      "sourceKind": "diagnostic-report",
+      "sourceRef": "candidate-turn-1780675023023-df0183e286b84b1e",
+      "title": "本轮项目回顾",
+      "draftSkillPath": "D:\\code\\EasyPhone_AI\\.openprd\\knowledge\\drafts\\openprd-experience-diagnostic-candidate-turn-1780675023023-df0183e286b84b1e\\SKILL.md"
+    },
+    {
+      "candidateId": "candidate-turn-1780673773994-2017220c451e2594",
+      "status": "pending-review",
+      "path": "D:\\code\\EasyPhone_AI\\.openprd\\knowledge\\candidates\\candidate-turn-1780673773994-2017220c451e2594\\candidate.json",
+      "sourceKind": "diagnostic-report",
+      "sourceRef": "candidate-turn-1780673773994-2017220c451e2594",
+      "title": "需要打包成安卓手机app的apk吗？如果需要的话，请你新开在项目中新开一个文件夹来做这件事情",
+      "draftSkillPath": "D:\\code\\EasyPhone_AI\\.openprd\\knowledge\\drafts\\openprd-experience-diagnostic-candidate-turn-1780673773994-2017220c451e2594\\SKILL.md"
+    }
+  ],
+  "drafts": [
+    {
+      "skillName": "openprd-experience-diagnostic-candidate-turn-1781085735549-552691f6fac4e981",
+      "path": "D:\\code\\EasyPhone_AI\\.openprd\\knowledge\\drafts\\openprd-experience-diagnostic-candidate-turn-1781085735549-552691f6fac4e981\\SKILL.md",
+      "candidateId": "candidate-turn-1781085735549-552691f6fac4e981",
+      "status": "pending-review"
+    },
+    {
+      "skillName": "openprd-experience-diagnostic-candidate-turn-1781069292735-675bd8d0a4bfb023",
+      "path": "D:\\code\\EasyPhone_AI\\.openprd\\knowledge\\drafts\\openprd-experience-diagnostic-candidate-turn-1781069292735-675bd8d0a4bfb023\\SKILL.md",
+      "candidateId": "candidate-turn-1781069292735-675bd8d0a4bfb023",
+      "status": "pending-review"
+    },
+    {
+      "skillName": "openprd-experience-diagnostic-candidate-turn-1780675023023-df0183e286b84b1e",
+      "path": "D:\\code\\EasyPhone_AI\\.openprd\\knowledge\\drafts\\openprd-experience-diagnostic-candidate-turn-1780675023023-df0183e286b84b1e\\SKILL.md",
+      "candidateId": "candidate-turn-1780675023023-df0183e286b84b1e",
+      "status": "pending-review"
+    },
+    {
+      "skillName": "openprd-experience-diagnostic-candidate-turn-1780673773994-2017220c451e2594",
+      "path": "D:\\code\\EasyPhone_AI\\.openprd\\knowledge\\drafts\\openprd-experience-diagnostic-candidate-turn-1780673773994-2017220c451e2594\\SKILL.md",
+      "candidateId": "candidate-turn-1780673773994-2017220c451e2594",
+      "status": "pending-review"
+    }
+  ]
+}

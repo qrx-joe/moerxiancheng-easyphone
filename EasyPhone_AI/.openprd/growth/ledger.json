@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "updatedAt": "2026-06-10T10:08:19.671Z",
+  "summary": {
+    "eventCount": 3,
+    "observed": 2,
+    "pendingObserved": 0,
+    "autoApplied": 1,
+    "manualApplied": 0,
+    "reconciledAutoApplied": 0,
+    "rejected": 0,
+    "skipped": 1,
+    "completionCheckpoints": 1,
+    "skippedReasons": {
+      "candidate-applied": 1
+    },
+    "current": {
+      "total": 3,
+      "pending": 2,
+      "applied": 1,
+      "rejected": 0
+    }
+  },
+  "recentEvents": [
+    {
+      "version": 1,
+      "at": "2026-06-08T11:01:45.705Z",
+      "action": "observe",
+      "outcome": "skipped-candidate-applied",
+      "candidateId": "code-extension-json",
+      "candidateType": "code-extension",
+      "scope": "project",
+      "autoApplied": false,
+      "applyMode": null,
+      "reason": "candidate-applied",
+      "changed": []
+    },
+    {
+      "version": 1,
+      "at": "2026-06-08T11:01:45.690Z",
+      "action": "observe",
+      "outcome": "auto-applied",
+      "candidateId": "code-extension-json",
+      "candidateType": "code-extension",
+      "scope": "project",
+      "autoApplied": true,
+      "applyMode": "auto",
+      "reason": "safe-code-extension",
+      "changed": [
+        "developmentStandards.codeFileLines.codeFileExtensions += .json"
+      ]
+    },
+    {
+      "version": 1,
+      "at": "2026-06-08T10:02:56.986Z",
+      "action": "checkpoint",
+      "outcome": "quality-verify",
+      "candidateId": null,
+      "candidateType": null,
+      "scope": "project",
+      "autoApplied": false,
+      "applyMode": null,
+      "reason": "package.json|README.md|scripts\\EasyPhone_AI_scripts_README.md|scripts\\smoke.mjs",
+      "changed": [
+        "package.json",
+        "README.md",
+        "scripts\\EasyPhone_AI_scripts_README.md",
+        "scripts\\smoke.mjs",
+        "scripts\\verify-optional-deps.mjs",
+        "src\\app\\api\\route\\EasyPhone_AI_route_README.md",
+        "src\\app\\api\\route\\route.ts",
+        "src\\app\\confirm\\confirm-actions.tsx",
+        "src\\app\\confirm\\EasyPhone_AI_confirm_README.md",
+        "src\\app\\confirm\\page.tsx",
+        "src\\app\\EasyPhone_AI_app_README.md",
+        "src\\app\\globals.css"
+      ]
+    }
+  ]
+}

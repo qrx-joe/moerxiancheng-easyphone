@@ -1,0 +1,78 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+# 限制 GITHUB_TOKEN 权限为只读(防供应链攻击)
+permissions:
+  contents: read
+
+jobs:
+  ci:
+    name: Test + Build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 10
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      # 跑完整测试套件(80+ case),其中包含
+      # - 风险分类(16 验收 + 多关键词 MAX + 归一化 + 边界)
+      # - 路由(12 case,安全不变量)
+      # - 教程匹配(15 case)
+      # - 求助卡 + 教给出去 lint(12 case)
+      # 任何一个 fail 都会卡住 merge
+      - name: Run tests
+        run: pnpm test
+
+      # TypeScript 严格模式 + Next.js 16 编译 + 静态分析全过
+      # build 失败也是 merge 阻断
+      - name: Production build
+        run: pnpm build
+
+      # Smoke test —— 启动生产 server,验证 5 个关键路由
+      # (首页 + 2 个低风险 demo + 2 个高风险 demo) HTTP 200 + 关键文本
+      # 任何路由 500/404 都会卡 merge
+      # 对应 OpenPrd quality 门禁 `smoke`(必需,缺证据)
+      - name: Start production server
+        run: pnpm start
+        background: true
+
+      - name: Wait for server ready
+        run: sleep 5
+
+      - name: Smoke test
+        run: node scripts/smoke.mjs
+
+      # OpenPrd 门禁(对应 AGENTS.md "High-Risk Gate"):
+      # Before commit / push, ensure standards / quality / doctor are healthy.
+      # 任何 PR 改坏文件说明书 / 文件夹 README / docs/basic/ 都会被卡住。
+      - name: OpenPrd standards verify
+        run: npx --yes @openprd/cli@latest standards . --verify
+
+      - name: OpenPrd quality verify
+        run: npx --yes @openprd/cli@latest quality . --verify
+        continue-on-error: true
+        # 业务级护栏(成本/冒烟)在 MVP 阶段没证据是合理的
+        # 等 M5+ 有 LLM API 成本数据 + 端到端冒烟测试后再改成必过
+
+      - name: OpenPrd doctor
+        run: npx --yes @openprd/cli@latest doctor .

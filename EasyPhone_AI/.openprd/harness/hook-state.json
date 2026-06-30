@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "active": true,
+  "lastEventAt": "2026-06-17 17:25:16",
+  "lastFingerprint": "dbe46f6bd12f1af1",
+  "counters": {
+    "PreToolUse": 7,
+    "Stop": 42,
+    "UserPromptSubmit": 14
+  },
+  "suppressions": {
+    "inputLock": false
+  },
+  "lastEvent": "Stop",
+  "recentFingerprints": {
+    "dbe46f6bd12f1af1": 1781688316468
+  }
+}

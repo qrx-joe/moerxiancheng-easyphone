@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "candidateId": "candidate-turn-1780675023023-df0183e286b84b1e",
+  "status": "pending-review",
+  "createdAt": "2026-06-07 16:56:43",
+  "updatedAt": "2026-06-07 16:57:30",
+  "sourceKind": "diagnostic-report",
+  "sourceRef": "candidate-turn-1780675023023-df0183e286b84b1e",
+  "title": "本轮项目回顾",
+  "summary": "本轮修改了 12 个可沉淀文件。 本轮结果里已经出现可复用的症状、排查线索或根因模式，不应该只留在当前对话里。 已记录 3 条回顾信号。",
+  "categories": [
+    "hidden-debug-knowledge",
+    "high-impact-fix"
+  ],
+  "reasons": [
+    "本轮结果里已经出现可复用的症状、排查线索或根因模式，不应该只留在当前对话里。",
+    "这次修复已经带有验证或收尾证据，适合尽快抽象成项目级研发经验。"
+  ],
+  "touchedFiles": [
+    "src/app/confirm/confirm-actions.tsx",
+    "src/app/confirm/page.tsx",
+    "src/app/layout.tsx",
+    "src/app/page.tsx",
+    "src/app/risk-alert/risk-alert-client.tsx",
+    "src/app/tutorial/page.tsx",
+    "src/app/tutorial/tutorial-client.tsx",
+    "src/lib/ai/route-with-fallback.test.ts",
+    "src/lib/speech/speak-button.tsx",
+    "src/lib/speech/speech-rate.tsx",
+    "src/lib/speech/use-speech-recognition.ts",
+    "src/lib/speech/voice-input-button.tsx"
+  ],
+  "reviewSignals": [
+    {
+      "id": "run-verify",
+      "kind": "run-verify",
+      "at": "2026-06-07 16:57:30",
+      "ok": true,
+      "productionReady": true,
+      "attentionGates": [],
+      "summary": "run verify passed",
+      "touchedFiles": []
+    },
+    {
+      "id": "quality-verify",
+      "kind": "quality-verify",
+      "at": "2026-06-07 16:57:30",
+      "ok": true,
+      "productionReady": true,
+      "attentionGates": [],
+      "summary": "quality production-ready",
+      "touchedFiles": []
+    },
+    {
+      "id": "dev-check",
+      "kind": "dev-check",
+      "at": "2026-06-07 16:56:43",
+      "ok": true,
+      "productionReady": null,
+      "attentionGates": [],
+      "summary": "dev-check attention=0, warning=0",
+      "touchedFiles": [
+        "src/app/confirm/confirm-actions.tsx",
+        "src/app/confirm/page.tsx",
+        "src/app/layout.tsx",
+        "src/app/page.tsx",
+        "src/app/risk-alert/risk-alert-client.tsx",
+        "src/app/tutorial/page.tsx",
+        "src/app/tutorial/tutorial-client.tsx",
+        "src/lib/ai/route-with-fallback.test.ts",
+        "src/lib/speech/speak-button.tsx",
+        "src/lib/speech/speech-rate.tsx",
+        "src/lib/speech/use-speech-recognition.ts",
+        "src/lib/speech/voice-input-button.tsx"
+      ]
+    }
+  ],
+  "files": {
+    "candidate": "D:\\code\\EasyPhone_AI\\.openprd\\knowledge\\candidates\\candidate-turn-1780675023023-df0183e286b84b1e\\candidate.json",
+    "candidateDir": "D:\\code\\EasyPhone_AI\\.openprd\\knowledge\\candidates\\candidate-turn-1780675023023-df0183e286b84b1e",
+    "draftSkill": "D:\\code\\EasyPhone_AI\\.openprd\\knowledge\\drafts\\openprd-experience-diagnostic-candidate-turn-1780675023023-df0183e286b84b1e\\SKILL.md"
+  },
+  "suggestedLearnCommand": "openprd quality . --learn --from .openprd\\knowledge\\candidates\\candidate-turn-1780675023023-df0183e286b84b1e"
+}

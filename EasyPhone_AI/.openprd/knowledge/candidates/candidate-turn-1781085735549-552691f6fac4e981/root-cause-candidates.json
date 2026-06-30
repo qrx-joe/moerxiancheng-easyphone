@@ -1,0 +1,44 @@
+[
+  {
+    "title": "Inspect package.json"
+  },
+  {
+    "title": "Inspect scripts/smoke.mjs"
+  },
+  {
+    "title": "Inspect scripts/verify-optional-deps.mjs"
+  },
+  {
+    "title": "Inspect src/app/api/route/route.ts"
+  },
+  {
+    "title": "Inspect src/app/confirm/confirm-actions.tsx"
+  },
+  {
+    "title": "Inspect src/app/confirm/page.tsx"
+  },
+  {
+    "title": "Inspect src/app/globals.css"
+  },
+  {
+    "title": "Inspect package.json"
+  },
+  {
+    "title": "Inspect scripts/smoke.mjs"
+  },
+  {
+    "title": "Inspect scripts/verify-optional-deps.mjs"
+  },
+  {
+    "title": "Inspect src/app/api/route/route.ts"
+  },
+  {
+    "title": "Inspect src/app/confirm/confirm-actions.tsx"
+  },
+  {
+    "title": "Inspect src/app/confirm/page.tsx"
+  },
+  {
+    "title": "Inspect src/app/globals.css"
+  }
+]

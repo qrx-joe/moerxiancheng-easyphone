@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Inspect src/domain/routing/deep-link-guard.ts"
+  },
+  {
+    "title": "Inspect src/domain/routing/deep-link-guard.test.ts"
+  },
+  {
+    "title": "Inspect src/domain/routing/deep-link-guard.wiring.test.ts"
+  },
+  {
+    "title": "Inspect src/app/confirm/page.tsx"
+  },
+  {
+    "title": "Inspect src/app/tutorial/page.tsx"
+  },
+  {
+    "title": "Inspect scripts/smoke.mjs"
+  },
+  {
+    "title": "Inspect docs/08-sprint-0-decisions.md"
+  }
+]

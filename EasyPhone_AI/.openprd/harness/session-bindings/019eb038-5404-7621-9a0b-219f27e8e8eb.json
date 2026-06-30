@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "sessionId": "019eb038-5404-7621-9a0b-219f27e8e8eb",
+  "promptPreview": "contentscript.js:14083 MaxListenersExceededWarning: Possible EventEmitter memory leak detected. 11 close listeners added. Use emitter.setMaxListeners() to increase limit n @ contentscript.js:14083 contentscript.js:14083 MaxListenersExceededWarning: Possible EventEmitter memory leak detected. 11 end listeners added. Use emitter.setMaxListeners() to increase limit n @ contentscript.js:14083 forward-logs-shared.ts:95 Download the React DevTools for a better development experience: https://react.dev",
+  "gateStatus": "requires-clarification",
+  "gateActive": true,
+  "createdAt": "2026-06-10 14:38:17",
+  "updatedAt": "2026-06-10 14:38:17"
+}

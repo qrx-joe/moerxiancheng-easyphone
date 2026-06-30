@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "active": true,
+  "status": "requires-clarification",
+  "openedAt": "2026-06-10 14:38:17",
+  "updatedAt": "2026-06-10 14:38:17",
+  "promptPreview": "contentscript.js:14083 MaxListenersExceededWarning: Possible EventEmitter memory leak detected. 11 close listeners added. Use emitter.setMaxListeners() to increase limit n @ contentscript.js:14083 contentscript.js:14083 MaxListenersExceededWarning: Possible EventEmitter memory leak detected. 11 end listeners added. Use emitter.setMaxListeners() to increase limit n @ contentscript.js:14083 forward-logs-shared.ts:95 Download the React DevTools for a better development experience: https://react.dev",
+  "reason": "requirement-intake routing candidate",
+  "requiredFlow": [
+    "requirement-intake",
+    "clarify",
+    "capture",
+    "synthesize",
+    "review",
+    "change-generate",
+    "tasks",
+    "implementation"
+  ],
+  "intakeMode": "deep-reflection",
+  "intent": {
+    "promptText": "contentscript.js:14083 MaxListenersExceededWarning: Possible EventEmitter memory leak detected. 11 close listeners added. Use emitter.setMaxListeners() to increase limit\nn @ contentscript.js:14083\ncontentscript.js:14083 MaxListenersExceededWarning: Possible EventEmitter memory leak detected. 11 end listeners added. Use emitter.setMaxListeners() to increase limit\nn @ contentscript.js:14083\nforward-logs-shared.ts:95 Download the React DevTools for a better development experience: https://react.dev/link/react-devtools\nforward-logs-shared.ts:95 [HMR] connected\nforward-logs-shared.ts:95 Error restoring session i: Failed to connect to MetaMask\n    at Object.connect (inpage.js:7:81161)Caused by: Error: MetaMask extension not found\n    at inpage.js:4:41625\n(anonymous) @ forward-logs-shared.ts:95\ninpage.js:7 Uncaught (in promise) i: Failed to connect to MetaMask\n    at Object.connect (inpage.js:7:81161)Caused by: Error: MetaMask extension not found\n    at inpage.js:4:41625\nforward-logs-shared.ts:95 [Fast Refresh] rebuilding\nforward-logs-shared.ts:95 [Fast Refresh] done in 122ms\n2contentscript.js:14083 ObjectMultiplex - orphaned data for stream \"app-init-liveness\"\nwarn @ contentscript.js:14083\n2contentscript.js:14083 ObjectMultiplex - orphaned data for stream \"background-liveness\"\nwarn @ contentscript.js:14083\n2contentscript.js:14083 ObjectMultiplex - malformed chunk without name \"[object Object]\"\nwarn @ contentscript.js:14083\ncontentscript.js:14083 MaxListenersExceededWarning: Possible EventEmitter memory leak detected. 11 error listeners added. Use emitter.setMaxListeners() to increase limit\nn @ contentscript.js:14083\ncontentscript.js:14063 [object Object] Resetting the streams.\nL @ contentscript.js:14063\ncontentscript.js:14063 Uncaught Error: Extension context invalidated.",
+    "requiresIntake": true,
+    "explicitExecution": false,
+    "confirmation": false,
+    "implementationConfirmation": false,
+    "noReviewRequested": false,
+    "noConfirmationRequested": false,
+    "reviewDecision": null,
+    "reviewCommand": null,
+    "readOnly": false,
+    "simpleConcrete": false,
+    "visualMockupRequest": false,
+    "continuationRequest": false,
+    "continuationSessionId": null,
+    "continuationTaskHandle": null,
+    "continuationWorkUnitId": null,
+    "publicRepoResearchRequest": false,
+    "externalTechResearchRequest": false,
+    "skillWorkflowEditRequest": false,
+    "secretsRequest": false,
+    "weappValidationRequest": false,
+    "browserSafetyRequest": false,
+    "productCopyRequest": false,
+    "shouldInject": true
+  },
+  "executionIntent": {
+    "explicitRequested": false,
+    "suppressExtraConfirmation": false,
+    "source": "default",
+    "latchedAt": "2026-06-10 14:38:17"
+  },
+  "approvalPolicy": {
+    "mode": "decision-points",
+    "reviewPolicy": "required",
+    "executionMode": "manual-after-review-and-tasks",
+    "suppressExtraConfirmation": false,
+    "maxClarificationQuestions": null
+  },
+  "reviewActionAuthorization": null,
+  "sessionId": "019eb038-5404-7621-9a0b-219f27e8e8eb"
+}

@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "active": true,
+  "status": "requires-clarification",
+  "openedAt": "2026-06-10 13:28:12",
+  "updatedAt": "2026-06-10 13:56:37",
+  "promptPreview": "如上，我需要录制一个演示视频，请生成一个视频脚本以及所配的字幕脚本。目标展示这个demo的完整功能",
+  "reason": "requirement-intake routing candidate",
+  "requiredFlow": [
+    "requirement-intake",
+    "clarify",
+    "capture",
+    "synthesize",
+    "review",
+    "change-generate",
+    "tasks",
+    "implementation"
+  ],
+  "intakeMode": "deep-reflection",
+  "intent": {
+    "promptText": "如上，我需要录制一个演示视频，请生成一个视频脚本以及所配的字幕脚本。目标展示这个demo的完整功能",
+    "requiresIntake": true,
+    "explicitExecution": false,
+    "confirmation": false,
+    "implementationConfirmation": false,
+    "noReviewRequested": false,
+    "noConfirmationRequested": false,
+    "reviewDecision": null,
+    "reviewCommand": null,
+    "readOnly": false,
+    "simpleConcrete": false,
+    "visualMockupRequest": false,
+    "continuationRequest": false,
+    "continuationSessionId": null,
+    "continuationTaskHandle": null,
+    "continuationWorkUnitId": null,
+    "publicRepoResearchRequest": false,
+    "externalTechResearchRequest": false,
+    "skillWorkflowEditRequest": false,
+    "secretsRequest": false,
+    "weappValidationRequest": false,
+    "browserSafetyRequest": false,
+    "productCopyRequest": false,
+    "shouldInject": true
+  },
+  "executionIntent": {
+    "explicitRequested": false,
+    "suppressExtraConfirmation": false,
+    "source": "default",
+    "latchedAt": "2026-06-10 13:56:37"
+  },
+  "approvalPolicy": {
+    "mode": "decision-points",
+    "reviewPolicy": "required",
+    "executionMode": "manual-after-review-and-tasks",
+    "suppressExtraConfirmation": false,
+    "maxClarificationQuestions": null
+  },
+  "reviewActionAuthorization": null,
+  "sessionId": "019eaffb-d249-7c70-91b4-8c25a4527eed"
+}

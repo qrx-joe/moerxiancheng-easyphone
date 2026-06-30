@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "active": true,
+  "kind": "deepwiki",
+  "status": "needs-deepwiki-evidence",
+  "openedAt": "2026-06-16 22:58:26",
+  "updatedAt": "2026-06-16 22:58:26",
+  "promptPreview": "# Overview Generate 0 to 3 hyperpersonalized suggestions for what this user can do with Codex in this local project: D:\\code\\EasyPhone_AI Get an understanding of the user's intent and goals by deeply viewing their connected apps. Suggest actionable tasks that they would actually act on/click. Infer what the user works on and their style from their connected apps. Optimize for relief: choose suggestions that make the user's life easier, reduce an open loop, unblock work, or prepare them for somet",
+  "localEvidenceSeen": false,
+  "externalEvidence": {
+    "readWikiStructure": false,
+    "askQuestion": false,
+    "resolveLibraryId": false,
+    "queryDocs": false
+  },
+  "sessionId": "019ed0f0-7196-7a91-ab7a-ba20a0ab26ba"
+}
